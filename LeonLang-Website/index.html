@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeonLang — The Next Generation Programming Language</title>
+  <meta name="description" content="LeonLang is a modern, simple and powerful programming language for developers.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#"><span class="lion">♞</span> Leon<span>Lang</span></a>
+  <button class="menu" aria-label="Open menu">☰</button>
+  <nav>
+    <a href="#docs">Docs</a><a href="#learn">Learn</a><a href="#playground">Playground</a>
+    <a href="#packages">Packages</a><a href="#community">Community</a><a href="#blog">Blog</a>
+  </nav>
+  <div class="nav-actions"><a class="github" href="https://github.com/" target="_blank">GitHub</a><a class="btn small" href="#install">Download</a></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="pill">v1.0.0 <span>Fast • Simple • Powerful</span></div>
+    <h1>The Next Generation<br>Programming Language</h1>
+    <div class="logo-text">LeonLang</div>
+    <p>LeonLang is a modern, simple and powerful programming language built for developers who want performance, productivity and joy.</p>
+    <div class="actions"><a class="btn" href="#docs">Get Started →</a><a class="btn ghost" href="#playground">Try Online　&lt;/&gt;</a></div>
+    <div class="meta">✦ Open Source　•　MIT License</div>
+  </div>
+  <div class="editor">
+    <div class="editor-top"><i></i><i></i><i></i><span>hello.leon　×　＋</span></div>
+    <pre><code><em>1</em> <b>// Hello, LeonLang!</b>
+<em>2</em> <strong>let</strong> name = <mark>"Leon"</mark>
+<em>3</em> <strong>let</strong> age = <mark>22</mark>
+
+<em>5</em> <strong>function</strong> greet(name) {
+<em>6</em>   <strong>print</strong> <mark>"Hello, "</mark> + name + <mark>"!"</mark>
+<em>7</em> }
+
+<em>9</em> <strong>if</strong> age &gt;= 18 {
+<em>10</em>   <strong>print</strong> <mark>"You are an adult."</mark>
+<em>11</em> } <strong>else</strong> {
+<em>12</em>   <strong>print</strong> <mark>"You are a minor."</mark>
+<em>13</em> }
+
+<em>15</em> greet(name)
+<em>16</em> <strong>print</strong> <mark>"Welcome to LeonLang 🚀"</mark></code></pre>
+    <div class="output">▶ Output</div>
+    <pre class="out">Hello, Leon!
+You are an adult.
+Welcome to LeonLang 🚀</pre>
+  </div>
+</section>
+
+<section class="panel" id="docs">
+  <h2>Why Developers Love <span>LeonLang</span></h2>
+  <div class="cards five">
+    <article><div class="icon">ϟ</div><h3>Fast & Efficient</h3><p>Built with performance in mind. LeonLang is designed to run code quickly.</p></article>
+    <article><div class="icon blue">&lt;/&gt;</div><h3>Simple Syntax</h3><p>Clean and readable syntax that makes coding a joy, not a burden.</p></article>
+    <article><div class="icon green">◇</div><h3>Modern Features</h3><p>Functions, modules, OOP, async programming and more.</p></article>
+    <article><div class="icon orange">□</div><h3>Safe & Reliable</h3><p>Strong error handling and a carefully designed runtime.</p></article>
+    <article><div class="icon">♟</div><h3>Open Source</h3><p>Community-driven and open source under the MIT License.</p></article>
+  </div>
+</section>
+
+<section class="panel install" id="install">
+  <div><h2>Install <span>LeonLang</span></h2><p>Install via our installer or package manager.</p>
+    <div class="os"><button class="active">▣ Windows</button><button>● macOS</button><button>♙ Linux</button></div>
+    <div class="command"><small># Using Leon package manager</small><br>leon install leon <button onclick="copyCmd()">▣</button></div>
+  </div>
+  <div class="terminal"><div class="dots">● ● ●</div><pre>C:\&gt; leon --version
+LeonLang 1.0.0
+
+C:\&gt; leon hello.leon
+Hello, Leon!
+You are an adult.
+Welcome to LeonLang 🚀
+
+C:\&gt; █</pre></div>
+</section>
+
+<section class="panel" id="packages">
+  <h2>Rich <span>Ecosystem</span></h2>
+  <div class="cards four">
+    <article><div class="bigicon">◇</div><h3>Package Manager</h3><p>Install and manage packages easily with <b>leon install</b>.</p><a href="#">Learn more →</a></article>
+    <article><div class="bigicon blue">▤</div><h3>Standard Library</h3><p>Built-in modules for files, HTTP, JSON, time and more.</p><a href="#">Explore →</a></article>
+    <article id="playground"><div class="bigicon green">⌘</div><h3>Playground</h3><p>Write, run and share LeonLang code online instantly.</p><a href="#">Try now →</a></article>
+    <article><div class="bigicon orange">⚒</div><h3>Developer Tools</h3><p>CLI, formatter, debugger, REPL and more to boost productivity.</p><a href="#">View tools →</a></article>
+  </div>
+</section>
+
+<section class="cta" id="learn">
+  <h2>Ready to build with <span>LeonLang?</span></h2>
+  <p>Start learning today and build something amazing.</p>
+  <a class="btn" href="#docs">Read the Docs →</a>
+</section>
+</main>
+
+<footer id="community">
+  <div class="footer-grid">
+    <div><a class="brand" href="#"><span class="lion">♞</span> Leon<span>Lang</span></a><p>LeonLang is a modern programming language for the next generation of developers.</p></div>
+    <div><h4>Resources</h4><a href="#docs">Documentation</a><a href="#learn">Tutorials</a><a href="#playground">Examples</a><a href="#">Changelog</a></div>
+    <div><h4>Community</h4><a href="#">Discord</a><a href="https://github.com/" target="_blank">GitHub</a><a href="#">Forums</a><a href="#">Contributing</a></div>
+    <div><h4>Legal</h4><a href="#">MIT License</a><a href="#">Privacy Policy</a><a href="#">Code of Conduct</a></div>
+    <div><h4>Stay Updated</h4><p>Get the latest news and updates about LeonLang.</p><form onsubmit="subscribe(event)"><input type="email" placeholder="Enter your email" required><button>Subscribe</button></form></div>
+  </div>
+  <div class="copyright">© 2026 LeonLang. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
